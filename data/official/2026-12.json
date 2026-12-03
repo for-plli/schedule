@@ -20,12 +20,28 @@
   ]
  },
  {
+  "id": "fda9625d-adc9-484d-aa65-196d55a485ad",
+  "title": "WEVERSE LIVE 🩷",
+  "utcStart": "2026-12-01T13:28:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/1-181879246?hl=ko"
+   }
+  ]
+ },
+ {
   "id": "4257a194-dfc0-4693-a493-a77c2dffa727",
   "title": "MBC FM4U 김이나의 별이 빛나는 밤에 💙💜",
   "utcStart": "2026-12-02T11:00:00.000Z",
   "isAllDay": false,
   "category": "ce09b4b4-98f5-4e21-ba0a-08f2ee17048a",
-  "links": []
+  "links": [
+   {
+    "url": "https://youtu.be/jfChPRp01bE?si=uP1fU5Aigr9McNlA"
+   }
+  ]
  },
  {
   "id": "25569bb1-cabe-4599-93ca-998e04114ae7",
