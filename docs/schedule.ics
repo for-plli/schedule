@@ -98,7 +98,9 @@ DTSTAMP:20260101T000000Z
 DTSTART:20261209T050000Z
 DTEND:20261209T060000Z
 SUMMARY:2027 시즌그리팅 판매
-DESCRIPTION:VLAST Shop · 재고 소진 시까지 · 옵션당 최대 2개
+DESCRIPTION:재고 소진 시까지 · 옵션당 최대 2개\nhttps://vlast
+ shop.com/\nhttps://shop.weverse.io/ko/shop/KRW/artists/167
+URL:https://vlastshop.com/
 CATEGORIES:플리
 BEGIN:VALARM
 ACTION:DISPLAY

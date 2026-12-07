@@ -512,7 +512,9 @@ function parseKey(k){ var p = k.split("-").map(Number); return new Date(Date.UTC
 function addDays(k,n){ var d = parseKey(k); d.setUTCDate(d.getUTCDate()+n); return keyOf(d); }
 function hostLabel(u){
   if(u.indexOf("youtu")>-1) return "YouTube";
+  if(u.indexOf("shop.weverse")>-1) return "Weverse Shop";
   if(u.indexOf("weverse")>-1) return "Weverse";
+  if(u.indexOf("vlastshop")>-1) return "VLAST Shop";
   return "링크";
 }
 function norm(e, src){
@@ -719,7 +721,8 @@ function fillDay(key, eyebrowId, headId, itemsId, hideAllDay){
     if(e.links.length){
       var ls = el("div","links");
       e.links.forEach(function(u,i){
-        var a = el("a",null,hostLabel(u)+(e.links.length>1 ? " "+(i+1) : "")+" 열기");
+        var hl = hostLabel(u), same = e.links.filter(function(v){ return hostLabel(v) === hl; }).length;   // 같은 종류 링크가 여러 개일 때만 번호
+        var a = el("a",null,hl+(same>1 ? " "+(e.links.slice(0,i+1).filter(function(v){ return hostLabel(v) === hl; }).length) : "")+" 열기");
         a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer";
         ls.appendChild(a);
       });

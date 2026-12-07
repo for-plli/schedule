@@ -512,7 +512,9 @@ function parseKey(k){ var p = k.split("-").map(Number); return new Date(Date.UTC
 function addDays(k,n){ var d = parseKey(k); d.setUTCDate(d.getUTCDate()+n); return keyOf(d); }
 function hostLabel(u){
   if(u.indexOf("youtu")>-1) return "YouTube";
+  if(u.indexOf("shop.weverse")>-1) return "Weverse Shop";
   if(u.indexOf("weverse")>-1) return "Weverse";
+  if(u.indexOf("vlastshop")>-1) return "VLAST Shop";
   return "링크";
 }
 function norm(e, src){
@@ -527,7 +529,7 @@ function norm(e, src){
   };
 }
 /* 플리 일정(티켓팅·예약): 한 번만 있는 일정은 FAN_RAW 에, 매달 반복되는 일정은 FAN_MONTHLY 에 적습니다. */
-var FAN_RAW = [{"id":"x-cda2fa33a5","title":"[앙코르] 팬클럽 선예매 인증 시작","utcStart":"2026-11-23T05:00:00.000Z","isAllDay":false,"note":"인증 ~12/1 23:59 · NOL · 회차당 1인 1매","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":false},{"id":"x-7f423068a9","title":"[앙코르] 팬클럽 선예매","utcStart":"2026-12-01T11:00:00.000Z","isAllDay":false,"note":"20:00~23:59 · NOL · 인증 필요","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":false},{"id":"x-4be615a453","title":"[앙코르] 팬클럽 선예매 인증 마감","utcStart":"2026-12-01T14:59:00.000Z","isAllDay":false,"note":"이 시간 전에 인증 완료","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":true},{"id":"x-6accd27be6","title":"[앙코르] 일반예매","utcStart":"2026-12-04T11:00:00.000Z","isAllDay":false,"note":"NOL · 1인 2매 · VIP 198,000 / 일반 154,000원","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":false},{"id":"x-903c5de0e2","title":"2027 시즌그리팅 판매","utcStart":"2026-12-09T05:00:00.000Z","isAllDay":false,"note":"VLAST Shop · 재고 소진 시까지 · 옵션당 최대 2개","links":[],"quiet":false},{"id":"x-65b2cd1189","title":"플레이브 데이 @DDP","utcStart":"2026-12-12T08:30:00.000Z","isAllDay":false,"note":"넥스트 크리에이티브 서울 · 무료","links":[{"url":"https://ddp.or.kr/index.html?menuno=239"},{"url":"https://www.youtube.com/watch?v=ZSmWvj1TLWM"}],"quiet":true}];
+var FAN_RAW = [{"id":"x-cda2fa33a5","title":"[앙코르] 팬클럽 선예매 인증 시작","utcStart":"2026-11-23T05:00:00.000Z","isAllDay":false,"note":"인증 ~12/1 23:59 · NOL · 회차당 1인 1매","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":false},{"id":"x-7f423068a9","title":"[앙코르] 팬클럽 선예매","utcStart":"2026-12-01T11:00:00.000Z","isAllDay":false,"note":"20:00~23:59 · NOL · 인증 필요","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":false},{"id":"x-4be615a453","title":"[앙코르] 팬클럽 선예매 인증 마감","utcStart":"2026-12-01T14:59:00.000Z","isAllDay":false,"note":"이 시간 전에 인증 완료","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":true},{"id":"x-6accd27be6","title":"[앙코르] 일반예매","utcStart":"2026-12-04T11:00:00.000Z","isAllDay":false,"note":"NOL · 1인 2매 · VIP 198,000 / 일반 154,000원","links":[{"url":"https://weverse.io/plave/notice/41168?hl=ko"}],"quiet":false},{"id":"x-903c5de0e2","title":"2027 시즌그리팅 판매","utcStart":"2026-12-09T05:00:00.000Z","isAllDay":false,"note":"재고 소진 시까지 · 옵션당 최대 2개","links":[{"url":"https://vlastshop.com/"},{"url":"https://shop.weverse.io/ko/shop/KRW/artists/167"}],"quiet":false},{"id":"x-65b2cd1189","title":"플레이브 데이 @DDP","utcStart":"2026-12-12T08:30:00.000Z","isAllDay":false,"note":"넥스트 크리에이티브 서울 · 무료","links":[{"url":"https://ddp.or.kr/index.html?menuno=239"},{"url":"https://www.youtube.com/watch?v=ZSmWvj1TLWM"}],"quiet":true}];
 var FAN_MONTHLY = [{"id":"m-5e8b5dd4","title":"십카페 예약","nth":3,"dow":4,"hour":16,"minute":0,"note":"","links":[],"quiet":false}];   /* ticketing.txt 의 '매월 N번째 요일 시각' 줄 */
 var REPEAT_FROM = "2026-12", REPEAT_UNTIL = "2029-06";
 function monthlyEvents(){
@@ -719,7 +721,8 @@ function fillDay(key, eyebrowId, headId, itemsId, hideAllDay){
     if(e.links.length){
       var ls = el("div","links");
       e.links.forEach(function(u,i){
-        var a = el("a",null,hostLabel(u)+(e.links.length>1 ? " "+(i+1) : "")+" 열기");
+        var hl = hostLabel(u), same = e.links.filter(function(v){ return hostLabel(v) === hl; }).length;   // 같은 종류 링크가 여러 개일 때만 번호
+        var a = el("a",null,hl+(same>1 ? " "+(e.links.slice(0,i+1).filter(function(v){ return hostLabel(v) === hl; }).length) : "")+" 열기");
         a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer";
         ls.appendChild(a);
       });
