@@ -80,6 +80,18 @@
   ]
  },
  {
+  "id": "c741d548-41d6-461a-9bed-32c60faa5813",
+  "title": "WEVERSE LIVE 💙",
+  "utcStart": "2026-12-08T22:00:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/2-182038862?hl=ko"
+   }
+  ]
+ },
+ {
   "id": "25569bb1-cabe-4599-93ca-998e04114ae7",
   "title": "PLAVE LIVE",
   "utcStart": "2026-12-14T11:00:00.000Z",
