@@ -92,8 +92,56 @@
   ]
  },
  {
+  "id": "56a2bfec-5cd3-48f5-a3d2-5248e17388a6",
+  "title": "WEVERSE LIVE 🖤",
+  "utcStart": "2026-12-09T09:59:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/4-244764760?hl=ko"
+   }
+  ]
+ },
+ {
+  "id": "5a48387d-17cf-4e3c-bb5b-9180d54edb7f",
+  "title": "WEVERSE LIVE ❤️",
+  "utcStart": "2026-12-09T11:45:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/2-182046298?hl=ko"
+   }
+  ]
+ },
+ {
+  "id": "e6753077-3304-4276-8b12-a8ceff4b4678",
+  "title": "WEVERSE LIVE ❤️🖤",
+  "utcStart": "2026-12-11T08:17:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/0-182051082?hl=ko"
+   }
+  ]
+ },
+ {
+  "id": "096c50c7-a43c-4715-98a5-d6d15843ca94",
+  "title": "WEVERSE LIVE ❤️🖤",
+  "utcStart": "2026-12-11T08:33:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/3-244815878?hl=ko"
+   }
+  ]
+ },
+ {
   "id": "25569bb1-cabe-4599-93ca-998e04114ae7",
-  "title": "PLAVE LIVE",
+  "title": "PLAVE LIVE 💙💜🩷❤️🖤",
   "utcStart": "2026-12-14T11:00:00.000Z",
   "isAllDay": false,
   "category": "aa3be5ab-8895-456c-a39b-dece94875531",
@@ -101,7 +149,7 @@
  },
  {
   "id": "f6cb2dd8-2b53-4c92-aaad-a59a260febb5",
-  "title": "PLAVE LIVE",
+  "title": "PLAVE LIVE 💙💜🩷❤️🖤",
   "utcStart": "2026-12-17T11:00:00.000Z",
   "isAllDay": false,
   "category": "aa3be5ab-8895-456c-a39b-dece94875531",
