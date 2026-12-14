@@ -9,7 +9,7 @@ STAMP = "20260101T000000Z"        # 고정값: 내용이 같으면 파일도 똑
 DEFAULT_MINUTES = 60              # 끝나는 시각이 없을 때 기본 길이
 ALARM_FAN = 10                    # 플리 일정(시간 있는 것) 알림: 10분 전
 # 알림을 줄 플레이브 일정의 제목 규칙 (공식·직접 입력 일정 중 제목이 맞는 것). 콘서트도 받으려면 |KEEP IT MANIC|CONCERT|콘서트 를 덧붙여요.
-PLAVE_ALARM_RE = re.compile(r"\bRELEASE\b", re.I)
+PLAVE_ALARM_RE = re.compile(r"\bRELEASE\b|^\s*PLAVE LIVE\b", re.I)   # 릴리즈 + 플레이브 라방(PLAVE LIVE)은 항상 알림 캘린더에
 MORNING_HOUR = 9                  # 일정이 있는 날 아침 알림 시각(한국 시간)
 BYDAY = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"]   # 자바스크립트 요일(일=0) 순서
 
@@ -132,7 +132,7 @@ def write_all(outdir, official, plave_extra, fan_once, fan_monthly, first_day, u
     rows = [(e["utcStart"], e["id"], event(e, ALARM_FAN, "플리")) for e in fan_once]
     since = f"{first_day:%Y-%m-%d}T00:00:00"
     for e in official + plave_extra:   # 알림을 줄 플레이브 일정 (지난 일정은 빼요)
-        if (PLAVE_ALARM_RE.search(e["title"]) or e.get("alarm")) and e["utcStart"] >= since:   # 릴리즈 + 6번째 칸에 '알림'
+        if (PLAVE_ALARM_RE.search(e["title"]) or e.get("alarm")) and e["utcStart"] >= since:   # 릴리즈·PLAVE LIVE + 6번째 칸에 '알림'
             rows.append((e["utcStart"], e["id"], event(e, ALARM_FAN, "플레이브")))
     lines = []
     for _, _, ev in sorted(rows, key=lambda r: (r[0], r[1])):
