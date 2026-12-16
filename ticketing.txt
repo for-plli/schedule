@@ -12,7 +12,7 @@
 # 2026-12-10 | 앨범 예약판매 마감 | 위버스샵 | https://example.com/notice
 # 2026-12-20 19:00 | 타이베이 공연 예매 오픈 | tixCraft | https://example.com/notice | Asia/Taipei
 
-매월 3번째 목 16:00 | 십카페 예약
+매월 3번째 목 16:00 | 십카페 예약 | | https://weverse.io/plave
 
 # ---- 2026 PLAVE World Tour [KEEP IT MANIC] Encore (고척스카이돔) ----
 2026-11-23 14:00 | [앙코르] 팬클럽 선예매 인증 시작 | 인증 ~12/1 23:59 · NOL · 회차당 1인 1매 | https://weverse.io/plave/notice/41168?hl=ko
