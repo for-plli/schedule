@@ -184,6 +184,33 @@
   ]
  },
  {
+  "id": "a4902d11-46e5-43b9-a48c-37b435d4943f",
+  "title": "WEVERSE LIVE 🩷",
+  "utcStart": "2026-12-16T12:30:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/2-182139541?hl=ko"
+   },
+   {
+    "url": "https://weverse.io/plave/live/3-244960982?hl=ko"
+   }
+  ]
+ },
+ {
+  "id": "ac9ff61d-b31c-49f0-b43a-deb97e5daa26",
+  "title": "WEVERSE LIVE 🖤",
+  "utcStart": "2026-12-17T02:47:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/3-244974313?hl=ko"
+   }
+  ]
+ },
+ {
   "id": "f6cb2dd8-2b53-4c92-aaad-a59a260febb5",
   "title": "PLAVE LIVE 💙💜🩷❤️🖤",
   "utcStart": "2026-12-17T11:00:00.000Z",
@@ -192,12 +219,36 @@
   "links": []
  },
  {
+  "id": "a4d764bb-867b-47e5-b257-25c119f2c7b2",
+  "title": "WEVERSE LIVE 💜",
+  "utcStart": "2026-12-19T13:13:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/1-182182836?hl=ko"
+   }
+  ]
+ },
+ {
   "id": "073e8edd-bef8-4e20-a0f0-a056baf61089",
   "title": "PLAVE LIVE 💙💜🩷❤️🖤",
   "utcStart": "2026-12-21T11:00:00.000Z",
   "isAllDay": false,
   "category": "aa3be5ab-8895-456c-a39b-dece94875531",
   "links": []
+ },
+ {
+  "id": "921ae487-1493-4728-bcd8-b0ed77f6ff1c",
+  "title": "[BEHIND] [KEEP IT MANIC] 🌌 월드 투어 비하인드 #5",
+  "utcStart": "2026-12-22T10:00:00.000Z",
+  "isAllDay": false,
+  "category": "b872fd0f-5338-4fb7-95bc-53cca6e1b11a",
+  "links": [
+   {
+    "url": "https://youtu.be/54hsS1NMg7Q"
+   }
+  ]
  },
  {
   "id": "e5b35471-b541-408f-81d3-f2bcd3c5a23c",
