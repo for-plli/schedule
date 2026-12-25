@@ -1,7 +1,7 @@
 [
  {
   "id": "2cdb2ef7-2ea9-4bf1-9eab-9005f9affbe2",
-  "title": "PLAVE LIVE",
+  "title": "PLAVE LIVE 💙💜🩷❤️🖤",
   "utcStart": "2026-12-30T11:00:00.000Z",
   "isAllDay": false,
   "category": "aa3be5ab-8895-456c-a39b-dece94875531",
@@ -13,6 +13,22 @@
   "utcStart": "2026-12-31T11:50:00.000Z",
   "isAllDay": false,
   "category": "ce09b4b4-98f5-4e21-ba0a-08f2ee17048a",
+  "links": []
+ },
+ {
+  "id": "e1d3a645-3df5-4422-8181-e0083cda6d84",
+  "title": "PLAVE LIVE",
+  "utcStart": "2027-01-04T11:00:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": []
+ },
+ {
+  "id": "440cdc51-9b0b-45e0-ae8e-31bfe31b2483",
+  "title": "PLAVE LIVE",
+  "utcStart": "2027-01-07T11:00:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
   "links": []
  },
  {
@@ -37,6 +53,22 @@
   "utcStart": "2027-01-24T08:00:00.000Z",
   "isAllDay": false,
   "category": "f0df43d2-9591-4044-8430-dbc1d78bd743",
+  "links": []
+ },
+ {
+  "id": "77bed9fb-2775-4cb4-88f5-fa4f3edf2b2d",
+  "title": "PLAVE LIVE",
+  "utcStart": "2027-01-26T11:00:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": []
+ },
+ {
+  "id": "f16d2ce8-b80f-4e63-9f81-b44fbdc694fa",
+  "title": "PLAVE LIVE",
+  "utcStart": "2027-01-28T11:00:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
   "links": []
  }
 ]
