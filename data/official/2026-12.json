@@ -259,6 +259,42 @@
   "links": []
  },
  {
+  "id": "c16d82a9-7815-485f-8480-af38a73015e6",
+  "title": "WEVERSE LIVE 💜",
+  "utcStart": "2026-12-25T07:41:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/4-245209211?hl=ko"
+   }
+  ]
+ },
+ {
+  "id": "12fd7d95-6f27-428b-9ea1-04dfb97f6625",
+  "title": "WEVERSE LIVE 🩷",
+  "utcStart": "2026-12-25T10:40:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/0-182255723?hl=ko"
+   }
+  ]
+ },
+ {
+  "id": "001f752c-679d-4a5e-8b08-cfe8742d8eba",
+  "title": "WEVERSE LIVE 💙",
+  "utcStart": "2026-12-27T09:05:00.000Z",
+  "isAllDay": false,
+  "category": "aa3be5ab-8895-456c-a39b-dece94875531",
+  "links": [
+   {
+    "url": "https://weverse.io/plave/live/3-245282241?hl=ko"
+   }
+  ]
+ },
+ {
   "id": "2cdb2ef7-2ea9-4bf1-9eab-9005f9affbe2",
   "title": "PLAVE LIVE 💙💜🩷❤️🖤",
   "utcStart": "2026-12-30T11:00:00.000Z",
