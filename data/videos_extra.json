@@ -96,5 +96,19 @@
 "manual": true,
 "dateGuessed": true,
 "channel": ""
+},
+{
+"id": "yt-V_zqRDHXjLo",
+"title": "[2026 MBC 가요대제전] PLAVE (플레이브) - Star Trace, MBC 261231 방송",
+"utcStart": "2026-12-31T14:03:25Z",
+"isAllDay": false,
+"links": [
+{
+"url": "https://www.youtube.com/watch?v=V_zqRDHXjLo"
+}
+],
+"manual": true,
+"dateGuessed": true,
+"channel": "MBCkpop"
 }
 ]
