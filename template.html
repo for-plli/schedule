@@ -515,6 +515,8 @@ function hostLabel(u){
   if(u.indexOf("shop.weverse")>-1) return "Weverse Shop";
   if(u.indexOf("weverse")>-1) return "Weverse";
   if(u.indexOf("vlastshop")>-1) return "VLAST Shop";
+  if(u.indexOf("instagram")>-1) return "Instagram";
+  if(/\/\/(?:www\.)?(?:x|twitter)\.com/.test(u)) return "X";
   return "링크";
 }
 function norm(e, src){
